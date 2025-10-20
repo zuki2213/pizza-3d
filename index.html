@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Pizza 3D</title>
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.0.1/model-viewer.min.js"></script>
+  <style>
+    html, body {
+      margin: 0; padding: 0; height: 100%; background: #f8f8f8;
+      display: flex; justify-content: center; align-items: center;
+    }
+    model-viewer {
+      width: 100%; max-width: 600px; height: 100%;
+    }
+  </style>
+</head>
+<body>
+  <model-viewer
+    src="pizza.glb"
+    ios-src="pizza.usdz"
+    ar
+    ar-modes="webxr scene-viewer quick-look"
+    camera-controls
+    auto-rotate
+    alt="Modelo 3D da Pizza">
+  </model-viewer>
+</body>
+</html>
+
